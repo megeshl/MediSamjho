@@ -1,0 +1,6 @@
+{
+  "name": "MediSamjho",
+  "description": "Your prescription, explained in your language, with safety checks. AI-powered prescription understanding, laboratory report explanations, medication safety checks, and multilingual voice assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
